@@ -1,0 +1,62 @@
+
+.navbar-custom {
+  background-color: #28a745; /* Green color */
+  padding: 0.8rem 1rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  font-family: 'Roboto', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #fff !important;
+  letter-spacing: 1px;
+}
+
+.logo-text {
+  font-family: 'Pacifico', cursive; /* Unique cursive font for Fresh */
+  font-size: 2rem;
+  color: #fff;
+}
+
+.navbar-nav .nav-link {
+  color: #fff !important;
+  margin-left: 1rem;
+  font-size: 1.1rem;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #fff;
+  transition: width 0.3s;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #e0f7ea !important;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+
+.navbar-toggler {
+  border-color: #fff;
+}
+
+.navbar-toggler-icon {
+
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,255,255,1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}

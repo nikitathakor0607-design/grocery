@@ -1,0 +1,45 @@
+.footer-section {
+  margin-top: 50px;
+}
+
+.footer-title {
+  color: #28a745;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.footer-text {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #dcdcdc;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.footer-links li:hover {
+  color: #28a745;
+}
+
+.footer-section input {
+  border-radius: 5px;
+}
+
+.footer-section button {
+  font-weight: 600;
+}
+
+.footer-bottom {
+  background-color: #000;
+  padding: 15px 0;
+  font-size: 14px;
+  color: #bbb;
+}
